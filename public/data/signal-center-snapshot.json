@@ -50,7 +50,7 @@
         "explanation": "One or more execution-quality measures are below the preferred baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-01T03:56:57.472Z"
+      "updatedAt": "2026-12-02T11:51:35.654Z"
     },
     {
       "stockCode": "MPMX",
@@ -93,7 +93,7 @@
         "explanation": "One or more execution-quality measures are below the preferred baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-01T03:56:57.472Z"
+      "updatedAt": "2026-12-02T11:51:35.654Z"
     },
     {
       "stockCode": "PGAS",
@@ -136,7 +136,7 @@
         "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-01T03:56:57.472Z"
+      "updatedAt": "2026-12-02T11:51:35.654Z"
     },
     {
       "stockCode": "PKPK",
@@ -179,10 +179,10 @@
         "explanation": "One or more execution-quality measures are below the preferred baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-01T03:56:57.472Z"
+      "updatedAt": "2026-12-02T11:51:35.654Z"
     }
   ],
   "source": "Signal Engine → Smartwatchlist Adapter",
   "mode": "SIGNAL_MONITOR",
-  "generatedAt": "2026-12-01T03:56:57.472Z"
+  "generatedAt": "2026-12-02T11:51:35.654Z"
 }
