@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T21:33:47.194Z",
- "marketDate": "2026-11-25",
+ "generatedAt": "2026-12-08T03:08:04.778Z",
+ "marketDate": "2026-12-07",
  "params": {
   "outcomeWindow": 20,
   "triggerWindow": 10,
@@ -17,10 +17,10 @@
  ],
  "sources": {
   "live": {
-   "entries": 153,
-   "shown": 63,
+   "entries": 159,
+   "shown": 68,
    "from": "2026-10-08",
-   "to": "2026-11-25"
+   "to": "2026-12-07"
   },
   "backfill": {
    "entries": 832,
@@ -34,38 +34,38 @@
    "source": "live",
    "shown": true,
    "group": "SEMUA",
-   "n": 32,
-   "stocks": 25,
-   "dates": 17,
+   "n": 37,
+   "stocks": 30,
+   "dates": 18,
    "fwd": {
     "h5": {
-     "n": 29,
-     "medRet": -2.74,
-     "medExcess": 2.35,
-     "beat": 72
+     "n": 32,
+     "medRet": -2.77,
+     "medExcess": 1.86,
+     "beat": 66
     },
     "h10": {
-     "n": 21,
-     "medRet": -3.42,
-     "medExcess": 6.37,
-     "beat": 81
+     "n": 31,
+     "medRet": -2.81,
+     "medExcess": 5.49,
+     "beat": 74
     },
     "h20": {
-     "n": 19,
+     "n": 21,
      "medRet": -6.85,
-     "medExcess": 5.34,
-     "beat": 79
+     "medExcess": 5.08,
+     "beat": 76
     }
    },
    "trade": {
-    "n": 12,
-    "t1Pct": 17,
-    "stopPct": 58,
-    "expPct": 25,
-    "avgR1": -0.5,
-    "avgR2": -0.37,
-    "trigPct": 59,
-    "pending": 11,
+    "n": 14,
+    "t1Pct": 14,
+    "stopPct": 64,
+    "expPct": 21,
+    "avgR1": -0.57,
+    "avgR2": -0.46,
+    "trigPct": 58,
+    "pending": 13,
     "t1Late": 0
    },
    "verdict": "BELUM CUKUP DATA"
@@ -74,38 +74,38 @@
    "source": "live",
    "shown": true,
    "group": "PRA-BREAKOUT",
-   "n": 20,
-   "stocks": 19,
-   "dates": 11,
+   "n": 24,
+   "stocks": 23,
+   "dates": 12,
    "fwd": {
     "h5": {
-     "n": 18,
+     "n": 20,
      "medRet": -2.77,
-     "medExcess": 1.86,
-     "beat": 67
+     "medExcess": 1.37,
+     "beat": 60
     },
     "h10": {
-     "n": 11,
-     "medRet": -6.1,
-     "medExcess": 5.49,
-     "beat": 73
+     "n": 19,
+     "medRet": -2.43,
+     "medExcess": 2.48,
+     "beat": 74
     },
     "h20": {
-     "n": 9,
+     "n": 11,
      "medRet": -6.85,
-     "medExcess": 7.93,
-     "beat": 89
+     "medExcess": 5.34,
+     "beat": 82
     }
    },
    "trade": {
-    "n": 3,
+    "n": 5,
     "t1Pct": 0,
     "stopPct": 100,
     "expPct": 0,
     "avgR1": -1,
     "avgR2": -1,
-    "trigPct": 59,
-    "pending": 10,
+    "trigPct": 58,
+    "pending": 11,
     "t1Late": 0
    },
    "verdict": "BELUM CUKUP DATA"
@@ -119,16 +119,16 @@
    "dates": 6,
    "fwd": {
     "h5": {
-     "n": 5,
-     "medRet": -2.46,
-     "medExcess": 7.71,
-     "beat": 80
+     "n": 6,
+     "medRet": -2.96,
+     "medExcess": 5.68,
+     "beat": 67
     },
     "h10": {
-     "n": 4,
-     "medRet": 0.1,
-     "medExcess": 14.68,
-     "beat": 100
+     "n": 6,
+     "medRet": -1.65,
+     "medExcess": 9.92,
+     "beat": 67
     },
     "h20": {
      "n": 4,
@@ -154,9 +154,9 @@
    "source": "live",
    "shown": true,
    "group": "PULLBACK",
-   "n": 6,
-   "stocks": 6,
-   "dates": 5,
+   "n": 7,
+   "stocks": 7,
+   "dates": 6,
    "fwd": {
     "h5": {
      "n": 6,
@@ -173,7 +173,7 @@
     "h20": {
      "n": 6,
      "medRet": -10.88,
-     "medExcess": 1.82,
+     "medExcess": 1.81,
      "beat": 67
     }
    },
@@ -185,7 +185,7 @@
     "avgR1": -0.68,
     "avgR2": -0.68,
     "trigPct": null,
-    "pending": 0,
+    "pending": 1,
     "t1Late": 0
    },
    "verdict": "BELUM CUKUP DATA"
@@ -194,39 +194,39 @@
    "source": "live",
    "shown": false,
    "group": "SEMUA",
-   "n": 29,
-   "stocks": 28,
-   "dates": 18,
+   "n": 30,
+   "stocks": 29,
+   "dates": 19,
    "fwd": {
     "h5": {
-     "n": 24,
-     "medRet": -6.49,
-     "medExcess": 4.02,
-     "beat": 63
+     "n": 29,
+     "medRet": 0,
+     "medExcess": 3.31,
+     "beat": 59
     },
     "h10": {
-     "n": 18,
-     "medRet": -5.14,
-     "medExcess": 3.91,
-     "beat": 61
+     "n": 24,
+     "medRet": -5.53,
+     "medExcess": -0.58,
+     "beat": 46
     },
     "h20": {
-     "n": 16,
-     "medRet": -14.65,
-     "medExcess": -0.3,
-     "beat": 50
+     "n": 17,
+     "medRet": -12.15,
+     "medExcess": 2.49,
+     "beat": 53
     }
    },
    "trade": {
-    "n": 20,
-    "t1Pct": 45,
-    "stopPct": 40,
-    "expPct": 15,
-    "avgR1": -0.19,
-    "avgR2": 0.02,
+    "n": 22,
+    "t1Pct": 50,
+    "stopPct": 36,
+    "expPct": 14,
+    "avgR1": -0.13,
+    "avgR2": 0.11,
     "trigPct": null,
-    "pending": 7,
-    "t1Late": 2
+    "pending": 5,
+    "t1Late": 3
    },
    "verdict": "BELUM CUKUP DATA"
   },
@@ -234,39 +234,39 @@
    "source": "live",
    "shown": false,
    "group": "BREAKOUT",
-   "n": 26,
-   "stocks": 25,
-   "dates": 17,
+   "n": 27,
+   "stocks": 26,
+   "dates": 18,
    "fwd": {
     "h5": {
-     "n": 21,
-     "medRet": -6.55,
-     "medExcess": 4.73,
-     "beat": 62
+     "n": 26,
+     "medRet": 0,
+     "medExcess": 4.02,
+     "beat": 58
     },
     "h10": {
-     "n": 16,
-     "medRet": -5.14,
-     "medExcess": 3.91,
-     "beat": 63
+     "n": 21,
+     "medRet": -5.56,
+     "medExcess": -1.13,
+     "beat": 48
     },
     "h20": {
-     "n": 14,
-     "medRet": -14.65,
-     "medExcess": -0.3,
-     "beat": 50
+     "n": 15,
+     "medRet": -12.15,
+     "medExcess": 2.49,
+     "beat": 53
     }
    },
    "trade": {
-    "n": 18,
-    "t1Pct": 50,
-    "stopPct": 33,
-    "expPct": 17,
-    "avgR1": -0.1,
-    "avgR2": 0.14,
+    "n": 20,
+    "t1Pct": 55,
+    "stopPct": 30,
+    "expPct": 15,
+    "avgR1": -0.04,
+    "avgR2": 0.23,
     "trigPct": null,
-    "pending": 6,
-    "t1Late": 2
+    "pending": 4,
+    "t1Late": 3
    },
    "verdict": "BELUM CUKUP DATA"
   },
@@ -285,10 +285,10 @@
      "beat": 67
     },
     "h10": {
-     "n": 2,
-     "medRet": -20.86,
-     "medExcess": -7.5,
-     "beat": 50
+     "n": 3,
+     "medRet": -2.76,
+     "medExcess": -0.02,
+     "beat": 33
     },
     "h20": {
      "n": 2,
@@ -531,10 +531,10 @@
      "beat": 50
     },
     "h20": {
-     "n": 297,
-     "medRet": -4.55,
-     "medExcess": 0.81,
-     "beat": 53
+     "n": 298,
+     "medRet": -4.59,
+     "medExcess": 0.76,
+     "beat": 52
     }
    },
    "trade": {
@@ -571,8 +571,8 @@
      "beat": 48
     },
     "h20": {
-     "n": 227,
-     "medRet": -5.19,
+     "n": 228,
+     "medRet": -5.37,
      "medExcess": 0.4,
      "beat": 51
     }
@@ -635,39 +635,39 @@
    "shown": false,
    "group": "SEMUA",
    "reason": "TELAT ENTRY",
-   "n": 25,
-   "stocks": 24,
-   "dates": 16,
+   "n": 26,
+   "stocks": 25,
+   "dates": 17,
    "fwd": {
     "h5": {
-     "n": 20,
-     "medRet": -6.23,
-     "medExcess": 5.32,
-     "beat": 70
+     "n": 25,
+     "medRet": 0,
+     "medExcess": 4.73,
+     "beat": 64
     },
     "h10": {
-     "n": 15,
-     "medRet": -5.04,
-     "medExcess": 4.14,
-     "beat": 67
+     "n": 20,
+     "medRet": -5.37,
+     "medExcess": 0.99,
+     "beat": 50
     },
     "h20": {
-     "n": 13,
-     "medRet": -17.14,
-     "medExcess": 2.49,
-     "beat": 54
+     "n": 14,
+     "medRet": -13.48,
+     "medExcess": 2.68,
+     "beat": 57
     }
    },
    "trade": {
-    "n": 17,
-    "t1Pct": 47,
-    "stopPct": 35,
-    "expPct": 18,
-    "avgR1": -0.17,
-    "avgR2": 0.03,
+    "n": 19,
+    "t1Pct": 53,
+    "stopPct": 32,
+    "expPct": 16,
+    "avgR1": -0.1,
+    "avgR2": 0.14,
     "trigPct": null,
-    "pending": 6,
-    "t1Late": 2
+    "pending": 4,
+    "t1Late": 3
    },
    "verdict": "BELUM CUKUP DATA"
   },
@@ -687,10 +687,10 @@
      "beat": 25
     },
     "h10": {
-     "n": 3,
-     "medRet": -29.89,
-     "medExcess": -18.77,
-     "beat": 33
+     "n": 4,
+     "medRet": -18,
+     "medExcess": -10.98,
+     "beat": 25
     },
     "h20": {
      "n": 3,
@@ -775,10 +775,10 @@
      "beat": 42
     },
     "h20": {
-     "n": 11,
-     "medRet": -28.75,
-     "medExcess": -21.72,
-     "beat": 18
+     "n": 12,
+     "medRet": -29.55,
+     "medExcess": -18.47,
+     "beat": 17
     }
    },
    "trade": {
@@ -797,6 +797,86 @@
  ],
  "recent": [
   {
+   "date": "2026-12-07",
+   "code": "BBNI",
+   "group": "PRA-BREAKOUT",
+   "status": "WATCH",
+   "source": "live",
+   "repeat": false,
+   "price": 3600,
+   "trigger": 3710,
+   "stop": 3513.57,
+   "target1": 4004.64,
+   "outcome": "MENUNGGU",
+   "R1": null,
+   "ret5": null,
+   "ret10": null
+  },
+  {
+   "date": "2026-12-07",
+   "code": "BBRI",
+   "group": "PRA-BREAKOUT",
+   "status": "WATCH",
+   "source": "live",
+   "repeat": false,
+   "price": 3080,
+   "trigger": 3200,
+   "stop": 3030,
+   "target1": 3455,
+   "outcome": "MENUNGGU",
+   "R1": null,
+   "ret5": null,
+   "ret10": null
+  },
+  {
+   "date": "2026-12-07",
+   "code": "ICBP",
+   "group": "PRA-BREAKOUT",
+   "status": "WATCH",
+   "source": "live",
+   "repeat": false,
+   "price": 7225,
+   "trigger": 7300,
+   "stop": 6929.46,
+   "target1": 7855.8,
+   "outcome": "MENUNGGU",
+   "R1": null,
+   "ret5": null,
+   "ret10": null
+  },
+  {
+   "date": "2026-12-07",
+   "code": "SMGR",
+   "group": "PULLBACK",
+   "status": "TRIGGERED",
+   "source": "live",
+   "repeat": false,
+   "price": 1580,
+   "trigger": 1571.25,
+   "stop": 1440.89,
+   "target1": 1766.79,
+   "outcome": "MENUNGGU",
+   "R1": null,
+   "ret5": null,
+   "ret10": null
+  },
+  {
+   "date": "2026-12-07",
+   "code": "WIIM",
+   "group": "PRA-BREAKOUT",
+   "status": "WATCH",
+   "source": "live",
+   "repeat": false,
+   "price": 1625,
+   "trigger": 1645,
+   "stop": 1522.68,
+   "target1": 1828.48,
+   "outcome": "MENUNGGU",
+   "R1": null,
+   "ret5": null,
+   "ret10": null
+  },
+  {
    "date": "2026-11-25",
    "code": "DEWI",
    "group": "PRA-BREAKOUT",
@@ -807,9 +887,9 @@
    "trigger": 254,
    "stop": 234,
    "target1": 284,
-   "outcome": "MENUNGGU",
-   "R1": null,
-   "ret5": null,
+   "outcome": "T1",
+   "R1": 1.5,
+   "ret5": 0.8,
    "ret10": null
   },
   {
@@ -823,9 +903,9 @@
    "trigger": 1100,
    "stop": 1060.71,
    "target1": 1158.93,
-   "outcome": "MENUNGGU",
+   "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
-   "ret5": null,
+   "ret5": -0.9,
    "ret10": null
   },
   {
@@ -841,7 +921,7 @@
    "target1": 1675,
    "outcome": "MENUNGGU",
    "R1": null,
-   "ret5": null,
+   "ret5": 5.3,
    "ret10": null
   },
   {
@@ -857,7 +937,7 @@
    "target1": 8831.7,
    "outcome": "MENUNGGU",
    "R1": null,
-   "ret5": null,
+   "ret5": -4.6,
    "ret10": null
   },
   {
@@ -873,8 +953,8 @@
    "target1": 1160,
    "outcome": "MENUNGGU",
    "R1": null,
-   "ret5": null,
-   "ret10": null
+   "ret5": 3.3,
+   "ret10": 4.7
   },
   {
    "date": "2026-11-23",
@@ -887,10 +967,10 @@
    "trigger": 254,
    "stop": 234,
    "target1": 284,
-   "outcome": "MENUNGGU",
-   "R1": null,
-   "ret5": null,
-   "ret10": null
+   "outcome": "T1",
+   "R1": 1.5,
+   "ret5": -0.8,
+   "ret10": 7.2
   },
   {
    "date": "2026-11-23",
@@ -903,10 +983,10 @@
    "trigger": 1100,
    "stop": 1055,
    "target1": 1167.5,
-   "outcome": "MENUNGGU",
+   "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
-   "ret5": null,
-   "ret10": null
+   "ret5": -0.9,
+   "ret10": -0.5
   },
   {
    "date": "2026-11-23",
@@ -921,8 +1001,8 @@
    "target1": 1712.5,
    "outcome": "MENUNGGU",
    "R1": null,
-   "ret5": null,
-   "ret10": null
+   "ret5": 0.7,
+   "ret10": 4.3
   },
   {
    "date": "2026-11-20",
@@ -935,10 +1015,10 @@
    "trigger": 1100,
    "stop": 1055,
    "target1": 1167.5,
-   "outcome": "MENUNGGU",
+   "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
-   "ret5": null,
-   "ret10": null
+   "ret5": 0,
+   "ret10": 0
   },
   {
    "date": "2026-11-20",
@@ -953,8 +1033,8 @@
    "target1": 69.48,
    "outcome": "T1",
    "R1": 1.03,
-   "ret5": null,
-   "ret10": null
+   "ret5": -7.8,
+   "ret10": -12.5
   },
   {
    "date": "2026-11-20",
@@ -969,8 +1049,8 @@
    "target1": 1750.8,
    "outcome": "MENUNGGU",
    "R1": null,
-   "ret5": null,
-   "ret10": null
+   "ret5": 0.3,
+   "ret10": 4.6
   },
   {
    "date": "2026-11-18",
@@ -986,7 +1066,7 @@
    "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
    "ret5": -5.3,
-   "ret10": null
+   "ret10": -3.5
   },
   {
    "date": "2026-11-18",
@@ -1002,7 +1082,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 0,
-   "ret10": null
+   "ret10": 0.8
   },
   {
    "date": "2026-11-17",
@@ -1018,7 +1098,7 @@
    "outcome": "STOP",
    "R1": -1,
    "ret5": -4.8,
-   "ret10": null
+   "ret10": -7.8
   },
   {
    "date": "2026-11-17",
@@ -1031,10 +1111,10 @@
    "trigger": 2570,
    "stop": 2357.5,
    "target1": 2888.75,
-   "outcome": "MENUNGGU",
-   "R1": null,
+   "outcome": "STOP",
+   "R1": -1,
    "ret5": 2.4,
-   "ret10": null
+   "ret10": -2.8
   },
   {
    "date": "2026-11-17",
@@ -1050,7 +1130,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 0,
-   "ret10": null
+   "ret10": 0.8
   },
   {
    "date": "2026-11-17",
@@ -1063,10 +1143,10 @@
    "trigger": 1100,
    "stop": 1047.32,
    "target1": 1179.02,
-   "outcome": "MENUNGGU",
+   "outcome": "TIDAK_TERPICU",
    "R1": null,
    "ret5": 0.5,
-   "ret10": null
+   "ret10": 0.5
   },
   {
    "date": "2026-11-16",
@@ -1079,10 +1159,10 @@
    "trigger": 10025,
    "stop": 9319.64,
    "target1": 11083.04,
-   "outcome": "MENUNGGU",
-   "R1": null,
+   "outcome": "STOP",
+   "R1": -1,
    "ret5": -3.3,
-   "ret10": null
+   "ret10": -5.8
   },
   {
    "date": "2026-11-16",
@@ -1095,10 +1175,10 @@
    "trigger": 2570,
    "stop": 2341.43,
    "target1": 2912.86,
-   "outcome": "MENUNGGU",
-   "R1": null,
+   "outcome": "STOP",
+   "R1": -1,
    "ret5": 0.8,
-   "ret10": null
+   "ret10": 6.1
   },
   {
    "date": "2026-11-16",
@@ -1114,7 +1194,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 2.9,
-   "ret10": null
+   "ret10": 6.3
   },
   {
    "date": "2026-11-16",
@@ -1130,7 +1210,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": -5.8,
-   "ret10": null
+   "ret10": -3.3
   },
   {
    "date": "2026-11-16",
@@ -1146,7 +1226,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 1.6,
-   "ret10": null
+   "ret10": 0.8
   },
   {
    "date": "2026-11-16",
@@ -1162,7 +1242,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 0,
-   "ret10": null
+   "ret10": 0.3
   },
   {
    "date": "2026-11-16",
@@ -1175,10 +1255,10 @@
    "trigger": 1100,
    "stop": 1047.32,
    "target1": 1179.02,
-   "outcome": "MENUNGGU",
+   "outcome": "TIDAK_TERPICU",
    "R1": null,
    "ret5": 0.5,
-   "ret10": null
+   "ret10": -0.5
   },
   {
    "date": "2026-11-16",
@@ -1194,7 +1274,7 @@
    "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
    "ret5": -6.1,
-   "ret10": null
+   "ret10": -5.9
   },
   {
    "date": "2026-11-13",
@@ -1210,7 +1290,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 1.9,
-   "ret10": null
+   "ret10": 9.7
   },
   {
    "date": "2026-11-13",
@@ -1226,7 +1306,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": -3.2,
-   "ret10": null
+   "ret10": -1.6
   },
   {
    "date": "2026-11-13",
@@ -1239,10 +1319,10 @@
    "trigger": 1100,
    "stop": 1046.43,
    "target1": 1180.36,
-   "outcome": "MENUNGGU",
+   "outcome": "TIDAK_TERPICU",
    "R1": null,
    "ret5": -0.5,
-   "ret10": null
+   "ret10": -0.5
   },
   {
    "date": "2026-11-13",
@@ -1258,7 +1338,7 @@
    "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
    "ret5": -3.8,
-   "ret10": null
+   "ret10": -4.3
   },
   {
    "date": "2026-11-12",
@@ -1274,7 +1354,7 @@
    "outcome": "MENUNGGU",
    "R1": null,
    "ret5": 6.9,
-   "ret10": null
+   "ret10": 6.4
   },
   {
    "date": "2026-11-12",
@@ -1287,10 +1367,10 @@
    "trigger": 1100,
    "stop": 1046.43,
    "target1": 1180.36,
-   "outcome": "MENUNGGU",
+   "outcome": "TIDAK_TERPICU",
    "R1": null,
    "ret5": -1.4,
-   "ret10": null
+   "ret10": -0.9
   },
   {
    "date": "2026-11-12",
@@ -1306,7 +1386,7 @@
    "outcome": "GAGAL_SEBELUM_TRIGGER",
    "R1": null,
    "ret5": -1.4,
-   "ret10": null
+   "ret10": -7.5
   },
   {
    "date": "2026-11-11",
@@ -1355,86 +1435,6 @@
    "R1": null,
    "ret5": 1.7,
    "ret10": 4.3
-  },
-  {
-   "date": "2026-11-09",
-   "code": "PRDA",
-   "group": "PRA-BREAKOUT",
-   "status": "WATCH",
-   "source": "live",
-   "repeat": true,
-   "price": 3700,
-   "trigger": 3760,
-   "stop": 3390,
-   "target1": 4315,
-   "outcome": "STOP",
-   "R1": -1,
-   "ret5": -10,
-   "ret10": -9.5
-  },
-  {
-   "date": "2026-11-06",
-   "code": "INTP",
-   "group": "PRA-BREAKOUT",
-   "status": "WATCH",
-   "source": "live",
-   "repeat": true,
-   "price": 5800,
-   "trigger": 5975,
-   "stop": 5375,
-   "target1": 6875,
-   "outcome": "MENUNGGU",
-   "R1": null,
-   "ret5": 3.9,
-   "ret10": 5.2
-  },
-  {
-   "date": "2026-11-06",
-   "code": "PRDA",
-   "group": "PRA-BREAKOUT",
-   "status": "WATCH",
-   "source": "live",
-   "repeat": true,
-   "price": 3690,
-   "trigger": 3760,
-   "stop": 3390,
-   "target1": 4315,
-   "outcome": "STOP",
-   "R1": -1,
-   "ret5": -3.3,
-   "ret10": -7.6
-  },
-  {
-   "date": "2026-11-05",
-   "code": "INTP",
-   "group": "PRA-BREAKOUT",
-   "status": "WATCH",
-   "source": "live",
-   "repeat": false,
-   "price": 5800,
-   "trigger": 5975,
-   "stop": 5375,
-   "target1": 6875,
-   "outcome": "MENUNGGU",
-   "R1": null,
-   "ret5": 0.4,
-   "ret10": 7.3
-  },
-  {
-   "date": "2026-11-05",
-   "code": "PRDA",
-   "group": "PRA-BREAKOUT",
-   "status": "WATCH",
-   "source": "live",
-   "repeat": true,
-   "price": 3650,
-   "trigger": 3760,
-   "stop": 3390,
-   "target1": 4315,
-   "outcome": "STOP",
-   "R1": -1,
-   "ret5": -0.8,
-   "ret10": -2.2
   }
  ]
 }

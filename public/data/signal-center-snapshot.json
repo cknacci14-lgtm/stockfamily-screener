@@ -1,37 +1,37 @@
 {
   "success": true,
-  "date": "2026-11-25",
-  "count": 4,
+  "date": "2026-12-07",
+  "count": 5,
   "filtered": {
-    "considered": 8,
-    "noTrade": 1,
-    "lateEntry": 3,
+    "considered": 6,
+    "noTrade": 0,
+    "lateEntry": 1,
     "wideStop": 0
   },
   "signals": [
     {
-      "stockCode": "DEWI",
-      "stockName": "Dewi Shri Farmindo Tbk.",
-      "setup": "BREAKOUT",
-      "status": "WATCH",
-      "price": 250,
-      "trigger": 254,
-      "invalidation": 234,
-      "target1": 284,
-      "target2": 304,
+      "stockCode": "SMGR",
+      "stockName": "Semen Indonesia (Persero) Tbk.",
+      "setup": "PULLBACK",
+      "status": "TRIGGERED",
+      "price": 1580,
+      "trigger": 1571.25,
+      "invalidation": 1440.89,
+      "target1": 1766.79,
+      "target2": 1897.14,
       "riskReward": 2.5,
       "riskLevel": "HIGH",
-      "entryGapPct": -1.6,
-      "rrFromPrice": 2.13,
+      "entryGapPct": 0.6,
+      "rrFromPrice": 1.34,
       "planStale": false,
-      "preBreakout": true,
-      "stopDistancePct": 6.4,
+      "preBreakout": false,
+      "stopDistancePct": 8.8,
       "stopWide": false,
-      "maxEntry": 259,
+      "maxEntry": 1603.84,
       "structure": {
-        "state": "BULLISH",
-        "label": "Bullish structure",
-        "explanation": "Price is above SMA20/SMA50 and positioned near a recent or 52-week high."
+        "state": "IMPROVING",
+        "label": "Structure improving",
+        "explanation": "Price remains above the main short/intermediate trend references with increasing price activity."
       },
       "participation": {
         "state": "CONTRACTING",
@@ -41,93 +41,7 @@
       "flow": {
         "state": "NEUTRAL",
         "label": "Foreign flow neutral",
-        "value": -0.000006137425412889771,
-        "explanation": "Foreign activity does not provide a decisive contextual signal."
-      },
-      "liquidity": {
-        "state": "HIGH_RISK",
-        "label": "Elevated liquidity risk",
-        "explanation": "One or more execution-quality measures are below the preferred baseline."
-      },
-      "signalDate": null,
-      "updatedAt": "2026-12-04T21:33:02.842Z"
-    },
-    {
-      "stockCode": "MPMX",
-      "stockName": "Mitra Pinasthika Mustika Tbk.",
-      "setup": "BREAKOUT",
-      "status": "WATCH",
-      "price": 1075,
-      "trigger": 1100,
-      "invalidation": 1060.71,
-      "target1": 1158.93,
-      "target2": 1198.21,
-      "riskReward": 2.5,
-      "riskLevel": "MEDIUM",
-      "entryGapPct": -2.3,
-      "rrFromPrice": 5.87,
-      "planStale": false,
-      "preBreakout": true,
-      "stopDistancePct": 1.3,
-      "stopWide": false,
-      "maxEntry": 1109.82,
-      "structure": {
-        "state": "NEUTRAL",
-        "label": "Neutral structure",
-        "explanation": "Price structure does not currently show a decisive directional condition."
-      },
-      "participation": {
-        "state": "CONTRACTING",
-        "label": "Participation contracting",
-        "explanation": "Multiple trading-activity measures are below their recent baseline."
-      },
-      "flow": {
-        "state": "NEUTRAL",
-        "label": "Foreign flow neutral",
-        "value": 0.00009858871657655395,
-        "explanation": "Foreign activity does not provide a decisive contextual signal."
-      },
-      "liquidity": {
-        "state": "HIGH_RISK",
-        "label": "Elevated liquidity risk",
-        "explanation": "One or more execution-quality measures are below the preferred baseline."
-      },
-      "signalDate": null,
-      "updatedAt": "2026-12-04T21:33:02.842Z"
-    },
-    {
-      "stockCode": "PGAS",
-      "stockName": "Perusahaan Gas Negara (Persero) Tbk.",
-      "setup": "BREAKOUT",
-      "status": "WATCH",
-      "price": 1520,
-      "trigger": 1570,
-      "invalidation": 1500,
-      "target1": 1675,
-      "target2": 1745,
-      "riskReward": 2.5,
-      "riskLevel": "MEDIUM",
-      "entryGapPct": -3.2,
-      "rrFromPrice": 7.75,
-      "planStale": false,
-      "preBreakout": true,
-      "stopDistancePct": 1.3,
-      "stopWide": false,
-      "maxEntry": 1587.5,
-      "structure": {
-        "state": "NEUTRAL",
-        "label": "Neutral structure",
-        "explanation": "Price structure does not currently show a decisive directional condition."
-      },
-      "participation": {
-        "state": "CONTRACTING",
-        "label": "Participation contracting",
-        "explanation": "Multiple trading-activity measures are below their recent baseline."
-      },
-      "flow": {
-        "state": "NEUTRAL",
-        "label": "Foreign flow neutral",
-        "value": 0.00002167078474831301,
+        "value": 0.00013725731418666115,
         "explanation": "Foreign activity does not provide a decisive contextual signal."
       },
       "liquidity": {
@@ -136,27 +50,113 @@
         "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-04T21:33:02.843Z"
+      "updatedAt": "2026-12-08T03:06:32.333Z"
     },
     {
-      "stockCode": "PKPK",
-      "stockName": "Paragon Karya Perkasa Tbk.",
+      "stockCode": "BBNI",
+      "stockName": "Bank Negara Indonesia (Persero) Tbk.",
       "setup": "BREAKOUT",
       "status": "WATCH",
-      "price": 7050,
-      "trigger": 7325,
-      "invalidation": 6320.54,
-      "target1": 8831.7,
-      "target2": 9836.16,
+      "price": 3600,
+      "trigger": 3710,
+      "invalidation": 3513.57,
+      "target1": 4004.64,
+      "target2": 4201.07,
       "riskReward": 2.5,
-      "riskLevel": "HIGH",
-      "entryGapPct": -3.8,
-      "rrFromPrice": 2.44,
+      "riskLevel": "MEDIUM",
+      "entryGapPct": -3,
+      "rrFromPrice": 4.68,
       "planStale": false,
       "preBreakout": true,
-      "stopDistancePct": 10.3,
+      "stopDistancePct": 2.4,
       "stopWide": false,
-      "maxEntry": 7576.12,
+      "maxEntry": 3759.11,
+      "structure": {
+        "state": "NEUTRAL",
+        "label": "Neutral structure",
+        "explanation": "Price structure does not currently show a decisive directional condition."
+      },
+      "participation": {
+        "state": "CONTRACTING",
+        "label": "Participation contracting",
+        "explanation": "Multiple trading-activity measures are below their recent baseline."
+      },
+      "flow": {
+        "state": "NEUTRAL",
+        "label": "Foreign flow neutral",
+        "value": 0.00001075800095308059,
+        "explanation": "Foreign activity does not provide a decisive contextual signal."
+      },
+      "liquidity": {
+        "state": "HEALTHY",
+        "label": "Healthy liquidity",
+        "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
+      },
+      "signalDate": null,
+      "updatedAt": "2026-12-08T03:06:32.333Z"
+    },
+    {
+      "stockCode": "BBRI",
+      "stockName": "Bank Rakyat Indonesia (Persero) Tbk.",
+      "setup": "BREAKOUT",
+      "status": "WATCH",
+      "price": 3080,
+      "trigger": 3200,
+      "invalidation": 3030,
+      "target1": 3455,
+      "target2": 3625,
+      "riskReward": 2.5,
+      "riskLevel": "MEDIUM",
+      "entryGapPct": -3.7,
+      "rrFromPrice": 7.5,
+      "planStale": false,
+      "preBreakout": true,
+      "stopDistancePct": 1.6,
+      "stopWide": false,
+      "maxEntry": 3242.5,
+      "structure": {
+        "state": "NEUTRAL",
+        "label": "Neutral structure",
+        "explanation": "Price structure does not currently show a decisive directional condition."
+      },
+      "participation": {
+        "state": "CONTRACTING",
+        "label": "Participation contracting",
+        "explanation": "Multiple trading-activity measures are below their recent baseline."
+      },
+      "flow": {
+        "state": "NEUTRAL",
+        "label": "Foreign flow neutral",
+        "value": 0.000007308291225460095,
+        "explanation": "Foreign activity does not provide a decisive contextual signal."
+      },
+      "liquidity": {
+        "state": "HEALTHY",
+        "label": "Healthy liquidity",
+        "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
+      },
+      "signalDate": null,
+      "updatedAt": "2026-12-08T03:06:32.333Z"
+    },
+    {
+      "stockCode": "ICBP",
+      "stockName": "Indofood CBP Sukses Makmur Tbk.",
+      "setup": "BREAKOUT",
+      "status": "WATCH",
+      "price": 7225,
+      "trigger": 7300,
+      "invalidation": 6929.46,
+      "target1": 7855.8,
+      "target2": 8226.34,
+      "riskReward": 2.5,
+      "riskLevel": "MEDIUM",
+      "entryGapPct": -1,
+      "rrFromPrice": 2.13,
+      "planStale": false,
+      "preBreakout": true,
+      "stopDistancePct": 4.1,
+      "stopWide": false,
+      "maxEntry": 7392.63,
       "structure": {
         "state": "NEUTRAL",
         "label": "Neutral structure",
@@ -170,19 +170,62 @@
       "flow": {
         "state": "NEUTRAL",
         "label": "Foreign flow neutral",
-        "value": -0.000014253075812259925,
+        "value": 0.00002383408416642037,
         "explanation": "Foreign activity does not provide a decisive contextual signal."
       },
       "liquidity": {
-        "state": "HIGH_RISK",
-        "label": "Elevated liquidity risk",
-        "explanation": "One or more execution-quality measures are below the preferred baseline."
+        "state": "HEALTHY",
+        "label": "Healthy liquidity",
+        "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-04T21:33:02.843Z"
+      "updatedAt": "2026-12-08T03:06:32.333Z"
+    },
+    {
+      "stockCode": "WIIM",
+      "stockName": "Wismilak Inti Makmur Tbk.",
+      "setup": "BREAKOUT",
+      "status": "WATCH",
+      "price": 1625,
+      "trigger": 1645,
+      "invalidation": 1522.68,
+      "target1": 1828.48,
+      "target2": 1950.8,
+      "riskReward": 2.5,
+      "riskLevel": "HIGH",
+      "entryGapPct": -1.2,
+      "rrFromPrice": 1.99,
+      "planStale": false,
+      "preBreakout": true,
+      "stopDistancePct": 6.3,
+      "stopWide": false,
+      "maxEntry": 1675.58,
+      "structure": {
+        "state": "NEUTRAL",
+        "label": "Neutral structure",
+        "explanation": "Price structure does not currently show a decisive directional condition."
+      },
+      "participation": {
+        "state": "CONTRACTING",
+        "label": "Participation contracting",
+        "explanation": "Multiple trading-activity measures are below their recent baseline."
+      },
+      "flow": {
+        "state": "NEUTRAL",
+        "label": "Foreign flow neutral",
+        "value": 0.00005417366908627793,
+        "explanation": "Foreign activity does not provide a decisive contextual signal."
+      },
+      "liquidity": {
+        "state": "THIN",
+        "label": "Thin liquidity",
+        "explanation": "Trading activity is materially below the minimum liquidity baseline."
+      },
+      "signalDate": null,
+      "updatedAt": "2026-12-08T03:06:32.333Z"
     }
   ],
   "source": "Signal Engine → Smartwatchlist Adapter",
   "mode": "SIGNAL_MONITOR",
-  "generatedAt": "2026-12-04T21:33:02.843Z"
+  "generatedAt": "2026-12-08T03:06:32.334Z"
 }
