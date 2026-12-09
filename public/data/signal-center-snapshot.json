@@ -50,7 +50,7 @@
         "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-08T03:06:32.333Z"
+      "updatedAt": "2026-12-09T00:10:16.369Z"
     },
     {
       "stockCode": "BBNI",
@@ -93,7 +93,7 @@
         "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-08T03:06:32.333Z"
+      "updatedAt": "2026-12-09T00:10:16.369Z"
     },
     {
       "stockCode": "BBRI",
@@ -136,7 +136,7 @@
         "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-08T03:06:32.333Z"
+      "updatedAt": "2026-12-09T00:10:16.369Z"
     },
     {
       "stockCode": "ICBP",
@@ -179,7 +179,7 @@
         "explanation": "Trading value, frequency, volume, and available history meet the minimum execution-quality baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-08T03:06:32.333Z"
+      "updatedAt": "2026-12-09T00:10:16.369Z"
     },
     {
       "stockCode": "WIIM",
@@ -222,10 +222,10 @@
         "explanation": "Trading activity is materially below the minimum liquidity baseline."
       },
       "signalDate": null,
-      "updatedAt": "2026-12-08T03:06:32.333Z"
+      "updatedAt": "2026-12-09T00:10:16.369Z"
     }
   ],
   "source": "Signal Engine → Smartwatchlist Adapter",
   "mode": "SIGNAL_MONITOR",
-  "generatedAt": "2026-12-08T03:06:32.334Z"
+  "generatedAt": "2026-12-09T00:10:16.369Z"
 }
